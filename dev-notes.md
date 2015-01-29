@@ -22,6 +22,8 @@ server/config.json
 ```
 
 ### development
+처음에 vagrant 등 개발 환경 구성하고 나면 몽고에 데이터가 없습니다.   
+프로젝트 디렉토리에서 아래 명령어를 실행하면 임시 데이터가 들어갑니다.
 
 #### 임시 데이터 넣기
 - node server/create-test-grade-data.js
